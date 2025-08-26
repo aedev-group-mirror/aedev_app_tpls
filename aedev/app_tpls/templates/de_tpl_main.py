@@ -12,7 +12,7 @@ from ae.kivy.apps import KivyMainApp                     # type: ignore # pylint
 from ae.kivy_sideloading import SideloadingMainAppMixin  # type: ignore # pylint: disable=import-error,no-name-in-module
 
 
-__version__ = '0.0.0'
+__version__ = '{NULL_VERSION}'
 
 
 class AppNameApp(SideloadingMainAppMixin, KivyMainApp):
