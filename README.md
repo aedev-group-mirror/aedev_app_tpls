@@ -1,12 +1,12 @@
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.aedev v0.3.26 -->
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.18 -->
-# app_tpls 0.3.18
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.aedev v0.3.30 -->
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.21 -->
+# app_tpls 0.3.19
 
 [![GitLab develop](https://img.shields.io/gitlab/pipeline/aedev-group/aedev_app_tpls/develop?logo=python)](
     https://gitlab.com/aedev-group/aedev_app_tpls)
 [![LatestPyPIrelease](
-    https://img.shields.io/gitlab/pipeline/aedev-group/aedev_app_tpls/release0.3.18?logo=python)](
-    https://gitlab.com/aedev-group/aedev_app_tpls/-/tree/release0.3.18)
+    https://img.shields.io/gitlab/pipeline/aedev-group/aedev_app_tpls/release0.3.19?logo=python)](
+    https://gitlab.com/aedev-group/aedev_app_tpls/-/tree/release0.3.19)
 [![PyPIVersions](https://img.shields.io/pypi/v/aedev_app_tpls)](
     https://pypi.org/project/aedev-app-tpls/#history)
 
