@@ -1,4 +1,4 @@
-# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.75
+# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.77
 """ setup of aedev namespace package portion app_tpls: aedev_app_tpls module main module. """
 import sys
 # noinspection PyUnresolvedReferences
@@ -28,26 +28,22 @@ setup_kwargs = {
             'aedev_project_tpls',
             'aedev_aedev',
             'anybadge',
-            'coverage-badge',
             'flake8',
             'mypy',
             'pylint',
             'pytest',
             'pytest-cov',
-            'pytest-django',
             'typing',
             'types-setuptools',
         ],
         'docs': [],
         'tests': [
             'anybadge',
-            'coverage-badge',
             'flake8',
             'mypy',
             'pylint',
             'pytest',
             'pytest-cov',
-            'pytest-django',
             'typing',
             'types-setuptools',
         ],
@@ -114,7 +110,7 @@ setup_kwargs = {
     },
     'python_requires': '>=3.12',
     'url': 'https://gitlab.com/aedev-group/aedev_app_tpls',
-    'version': '0.3.19',
+    'version': '0.3.20',
     'zip_safe': False,
 }
 
