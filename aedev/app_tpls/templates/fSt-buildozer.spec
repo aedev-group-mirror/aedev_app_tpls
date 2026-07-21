@@ -37,7 +37,7 @@ requirements = android, hostpython3==3.9.6, python3==3.9.6, filetype, kivy==2.3.
     oauthlib, openssl, proto-plus, protobuf, pyasn1, pyasn1-modules, pyopenssl, pyparsing, requests, requests_oauthlib,
     rsa, urllib3, uritemplate,
     ae.base, ae.files, ae.paths, ae.deep, ae.dynamicod, ae.i18n, ae.updater, ae.core, ae.literal, ae.cloud_storage,
-    ae.console, ae.parse_date, ae.gui, ae.kivy_auto_width, ae.kivy_dyn_chi, ae.kivy_relief_canvas,
+    ae.console, ae.gui, ae.kivy_auto_width, ae.kivy_dyn_chi, ae.kivy_relief_canvas,
     ae.kivy, ae.kivy_glsl, ae.kivy_user_prefs, ae.kivy_file_chooser, ae.kivy_iterable_displayer,
     ae.kivy_qr_displayer, ae.sideloading_server, ae.kivy_sideloading, ae.lisz_app_data, ae.oaio_model, ae.oaio_client
 

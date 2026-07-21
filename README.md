@@ -1,14 +1,14 @@
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.aedev vlocal -->
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.aedev v0.3.33 -->
 <!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls vlocal -->
-# app_tpls 0.3.21
+# app_tpls 0.3.22
 
 [![GitLab develop](https://img.shields.io/gitlab/pipeline/aedev-group/aedev_app_tpls/develop?logo=python)](
     https://gitlab.com/aedev-group/aedev_app_tpls)
 [![LatestPyPIrelease](
-    https://img.shields.io/gitlab/pipeline/aedev-group/aedev_app_tpls/release0.3.21?logo=python)](
-    https://gitlab.com/aedev-group/aedev_app_tpls/-/tree/release0.3.21)
+    https://img.shields.io/gitlab/pipeline/aedev-group/aedev_app_tpls/release0.3.22?logo=python)](
+    https://gitlab.com/aedev-group/aedev_app_tpls/-/tree/release0.3.22)
 [![PyPIVersions](https://img.shields.io/pypi/v/aedev_app_tpls)](
-    https://pypi.org/project/aedev-app_tpls/#history)
+    https://pypi.org/project/aedev-app-tpls/#history)
 
 >aedev namespace package portion app_tpls: aedev_app_tpls module main module.
 
@@ -26,13 +26,13 @@
 [![PyPIWheel](https://img.shields.io/pypi/wheel/aedev_app_tpls)](
     https://gitlab.com/aedev-group/aedev_app_tpls/)
 [![PyPIFormat](https://img.shields.io/pypi/format/aedev_app_tpls)](
-    https://pypi.org/project/aedev-app_tpls/)
+    https://pypi.org/project/aedev-app-tpls/)
 [![PyPILicense](https://img.shields.io/pypi/l/aedev_app_tpls)](
     https://gitlab.com/aedev-group/aedev_app_tpls/-/blob/develop/LICENSE.md)
 [![PyPIStatus](https://img.shields.io/pypi/status/aedev_app_tpls)](
-    https://libraries.io/pypi/aedev-app_tpls)
+    https://libraries.io/pypi/aedev-app-tpls)
 [![PyPIDownloads](https://img.shields.io/pypi/dm/aedev_app_tpls)](
-    https://pypi.org/project/aedev-app_tpls/#files)
+    https://pypi.org/project/aedev-app-tpls/#files)
 
 
 
@@ -43,7 +43,7 @@ aedev.app_tpls package
 in the currently active virtual environment:
  
 ```shell script
-pip install aedev-app_tpls
+pip install aedev-app-tpls
 ```
 
 if you want to contribute to this portion then first fork
