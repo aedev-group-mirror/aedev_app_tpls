@@ -1,15 +1,14 @@
-# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls vlocal
+# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.82
 """ setup of aedev namespace package portion app_tpls: aedev_app_tpls module main module. """
-import sys
-# noinspection PyUnresolvedReferences
 import pathlib
-# noinspection PyUnresolvedReferences
+import sys
+from typing import Any
 import setuptools
 
 
 print("SetUp " + __name__ + ": " + sys.executable + str(sys.argv) + f" {sys.path=}")
 
-setup_kwargs = {
+setup_kwargs: dict[str, Any] = {
     'author': 'AndiEcker',
     'author_email': 'aecker2@gmail.com',
     'classifiers': [
@@ -61,32 +60,32 @@ setup_kwargs = {
     'name': 'aedev_app_tpls',
     'package_data': {
         '': [
-            'templates/fSt-main.py',
             'templates/fSt-buildozer.spec',
-            'templates/requirements.txt',
+            'templates/fSt-main.py',
             'templates/main.kv',
-            'templates/MovPkg-ae_updater_moves/{project_name}.ini',
+            'templates/requirements.txt',
             'templates/MovPkg-ae_updater_moves/FStringEvalSuggestions.txt',
-            'templates/MovPkg-snd/filter_on.wav',
-            'templates/MovPkg-snd/filter_off.wav',
-            'templates/MovPkg-img/app_icon.png',
-            'templates/MovPkg-img/access_right_x.png',
+            'templates/MovPkg-ae_updater_moves/{project_name}.ini',
             'templates/MovPkg-img/access_right_C.png',
-            'templates/MovPkg-img/open_userz_access.png',
-            'templates/MovPkg-img/access_right_U.png',
             'templates/MovPkg-img/access_right_D.png',
             'templates/MovPkg-img/access_right_r.png',
+            'templates/MovPkg-img/access_right_U.png',
+            'templates/MovPkg-img/access_right_x.png',
             'templates/MovPkg-img/app_icon.jpg',
-            'templates/MovPkg-img/light_1/app_icon.png',
-            'templates/MovPkg-img/light_1/access_right_x.png',
+            'templates/MovPkg-img/app_icon.png',
+            'templates/MovPkg-img/open_userz_access.png',
             'templates/MovPkg-img/light_1/access_right_C.png',
-            'templates/MovPkg-img/light_1/open_userz_access.png',
-            'templates/MovPkg-img/light_1/access_right_U.png',
             'templates/MovPkg-img/light_1/access_right_D.png',
             'templates/MovPkg-img/light_1/access_right_r.png',
-            'templates/MovPkg-loc/es/Msg.txt',
+            'templates/MovPkg-img/light_1/access_right_U.png',
+            'templates/MovPkg-img/light_1/access_right_x.png',
+            'templates/MovPkg-img/light_1/app_icon.png',
+            'templates/MovPkg-img/light_1/open_userz_access.png',
             'templates/MovPkg-loc/de/Msg.txt',
             'templates/MovPkg-loc/en/Msg.txt',
+            'templates/MovPkg-loc/es/Msg.txt',
+            'templates/MovPkg-snd/filter_off.wav',
+            'templates/MovPkg-snd/filter_on.wav',
             'templates/main.kv',
         ],
     },
@@ -94,13 +93,13 @@ setup_kwargs = {
         'aedev.app_tpls',
         'aedev.app_tpls.templates',
         'aedev.app_tpls.templates.MovPkg-ae_updater_moves',
-        'aedev.app_tpls.templates.MovPkg-snd',
         'aedev.app_tpls.templates.MovPkg-img',
         'aedev.app_tpls.templates.MovPkg-loc',
+        'aedev.app_tpls.templates.MovPkg-snd',
         'aedev.app_tpls.templates.MovPkg-img.light_1',
-        'aedev.app_tpls.templates.MovPkg-loc.es',
         'aedev.app_tpls.templates.MovPkg-loc.de',
         'aedev.app_tpls.templates.MovPkg-loc.en',
+        'aedev.app_tpls.templates.MovPkg-loc.es',
     ],
     'project_urls': {
         'Bug Tracker': 'https://gitlab.com/aedev-group/aedev_app_tpls/-/issues',
@@ -110,10 +109,10 @@ setup_kwargs = {
     },
     'python_requires': '>=3.12',
     'url': 'https://gitlab.com/aedev-group/aedev_app_tpls',
-    'version': '0.3.21',
+    'version': '0.3.22',
     'zip_safe': False,
 }
 
 if __name__ == "__main__":
     setuptools.setup(**setup_kwargs)
-    pass
+    ...
