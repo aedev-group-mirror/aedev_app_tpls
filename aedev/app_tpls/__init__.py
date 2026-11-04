@@ -1,3 +1,9 @@
-""" aedev_app_tpls module main module """
+"""
+app projects templates
+======================
 
-__version__ = '0.3.22'
+this template portion provides code, configuration and resource files for Python applications.
+"""
+
+
+__version__ = '0.3.23'

@@ -1,5 +1,5 @@
-# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.82
-""" setup of aedev namespace package portion app_tpls: aedev_app_tpls module main module. """
+# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.108
+""" setup of aedev namespace package portion app_tpls: app projects templates. """
 import pathlib
 import sys
 from typing import Any
@@ -21,7 +21,7 @@ setup_kwargs: dict[str, Any] = {
         'Topic :: Software Development :: Libraries :: Python Modules',
         'Typing :: Typed',
     ],
-    'description': 'aedev namespace package portion app_tpls: aedev_app_tpls module main module',
+    'description': 'aedev namespace package portion app_tpls: app projects templates',
     'extras_require': {
         'dev': [
             'aedev_project_tpls',
@@ -60,10 +60,10 @@ setup_kwargs: dict[str, Any] = {
     'name': 'aedev_app_tpls',
     'package_data': {
         '': [
-            'templates/fSt-buildozer.spec',
             'templates/fSt-main.py',
             'templates/main.kv',
             'templates/requirements.txt',
+            'templates/fSt-buildozer.spec',
             'templates/MovPkg-ae_updater_moves/FStringEvalSuggestions.txt',
             'templates/MovPkg-ae_updater_moves/{project_name}.ini',
             'templates/MovPkg-img/access_right_C.png',
@@ -109,10 +109,10 @@ setup_kwargs: dict[str, Any] = {
     },
     'python_requires': '>=3.12',
     'url': 'https://gitlab.com/aedev-group/aedev_app_tpls',
-    'version': '0.3.22',
+    'version': '0.3.23',
     'zip_safe': False,
 }
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     setuptools.setup(**setup_kwargs)
     ...

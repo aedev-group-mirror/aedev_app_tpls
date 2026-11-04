@@ -21,7 +21,7 @@ source.exclude_dirs = bin, docs, htmlcov, mypy_report, tests
 
 # (list) List of exclusions using pattern matching
 source.exclude_patterns = __pycache__/**, **/__pycache__/**, build_log.txt, CONTRIBUTING.rst, *requirements*.txt
-# ae: change with refs PACKAGE_INCLUDE_FILES_PREFIX and COPIES_/OVERWRITES_/MOVES_SRC_FOLDER_NAME
+# ae: change with constants 'ae_updater_copies'/'ae_updater_over_copies'/'ae_updater_moves'/'ae_updater_over_moves'
 source.include_patterns = ae_updater_*/**/*
 
 # (str) Application versioning (method 2)
@@ -29,7 +29,7 @@ version.regex = __version__ = ['"](.*)['"]
 version.filename = %(source.dir)s/main.py
 
 # (list) Application requirements
-# added filetype package needed by kivy 2.3.1 but not to receipt (can be removed in kivy version >= 2.3.2)
+# added filetype package needed by Kivy 2.3.1 but not to receipt (can be removed in kivy version >= 2.3.2)
 requirements = android, hostpython3==3.9.6, python3==3.9.6, filetype, kivy==2.3.1, plyer,
     pypng, typing_extensions, qrcode, kivy_garden.qrcode,
     cachetools, chardet, credentials, google, google-api-core, google-api-python-client, googleapis-common-protos,
@@ -41,7 +41,7 @@ requirements = android, hostpython3==3.9.6, python3==3.9.6, filetype, kivy==2.3.
     ae.kivy, ae.kivy_glsl, ae.kivy_user_prefs, ae.kivy_file_chooser, ae.kivy_iterable_displayer,
     ae.kivy_qr_displayer, ae.sideloading_server, ae.kivy_sideloading, ae.lisz_app_data, ae.oaio_model, ae.oaio_client
 
-# (str) Presplash of the application
+# (str) pre-splash-screen shown at app startup
 presplash.filename = %(source.dir)s/img/app_icon.jpg
 
 # (str) Icon of the application
