@@ -6,4 +6,4 @@ this template portion provides code, configuration and resource files for Python
 """
 
 
-__version__ = '0.3.23'
+__version__ = '0.4.23'

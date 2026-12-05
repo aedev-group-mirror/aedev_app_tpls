@@ -41,9 +41,8 @@ class AppNameApp(SideloadingMainAppMixin, KivyMainApp):
         :param key_code:        code of the pressed key.
         :return:                True if key press event was handled, else False.
         """
-        self.vpo(f"{project_name}.on_key_press {{modifiers}}+{{key_code}}")
+        self.vpo(f"{{self.__class__.__name__}}.on_key_press {{modifiers}}+{{key_code}}")
 
-        # noinspection PyUnresolvedReferences
         return super().on_key_press(modifiers, key_code)
 
 
