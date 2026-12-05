@@ -1,5 +1,4 @@
 """ app_tpls unit tests. """
-
 from aedev.app_tpls.__init__ import __doc__, __version__
 
 

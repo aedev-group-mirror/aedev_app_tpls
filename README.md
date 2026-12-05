@@ -1,16 +1,16 @@
 <!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.aedev v0.3.36 -->
 <!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.33 -->
-# app_tpls 0.3.23
+# app_tpls 0.4.23
 
 [![GitLab develop](https://img.shields.io/gitlab/pipeline/aedev-group/aedev_app_tpls/develop?logo=python)](
     https://gitlab.com/aedev-group/aedev_app_tpls)
 [![LatestPyPIrelease](
-    https://img.shields.io/gitlab/pipeline/aedev-group/aedev_app_tpls/release0.3.23?logo=python)](
-    https://gitlab.com/aedev-group/aedev_app_tpls/-/tree/release0.3.23)
+    https://img.shields.io/gitlab/pipeline/aedev-group/aedev_app_tpls/release0.4.23?logo=python)](
+    https://gitlab.com/aedev-group/aedev_app_tpls/-/tree/release0.4.23)
 [![PyPIVersions](https://img.shields.io/pypi/v/aedev_app_tpls)](
     https://pypi.org/project/aedev-app-tpls/#history)
 
->aedev namespace package portion app_tpls: app projects templates.
+>aedev namespace /home/andi/src/aedev_app_tpls portion app_tpls: .
 
 [![Coverage](https://aedev-group.gitlab.io/aedev_app_tpls/coverage.svg)](
     https://aedev-group.gitlab.io/aedev_app_tpls/coverage/index.html)
